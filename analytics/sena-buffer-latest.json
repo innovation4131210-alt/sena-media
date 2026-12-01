@@ -1,8 +1,45 @@
 {
-  "capturedAt": "2026-12-01T04:05:16.774Z",
-  "tokyoDate": "2026-12-01",
+  "capturedAt": "2026-12-01T23:38:58.148Z",
+  "tokyoDate": "2026-12-02",
   "readOnly": true,
   "inventoryComplete": false,
+  "commercialGateViolated": true,
+  "commercialGateViolationCount": 3,
+  "commercialGateViolations": [
+    {
+      "id": "6b0e12f09931ce840d1aaa5e",
+      "sentAt": "2026-11-30T23:48:42.000Z",
+      "dueAt": "2026-11-30T23:48:42.000Z",
+      "externalLink": "https://www.instagram.com/p/DgYnxb4jutv/",
+      "signals": [
+        "pr_disclosure",
+        "sales_terms",
+        "sales_cta"
+      ]
+    },
+    {
+      "id": "6b0e12f09931ce840d1aaa61",
+      "sentAt": "2026-11-30T23:48:18.000Z",
+      "dueAt": "2026-11-30T23:48:18.000Z",
+      "externalLink": "https://www.instagram.com/p/DgYnujODoyV/",
+      "signals": [
+        "pr_disclosure",
+        "sales_terms",
+        "sales_cta"
+      ]
+    },
+    {
+      "id": "6b0e12f09931ce840d1aaa5b",
+      "sentAt": "2026-11-30T23:47:57.000Z",
+      "dueAt": "2026-11-30T23:47:57.000Z",
+      "externalLink": "https://www.instagram.com/p/DgYnsJ3DhLc/",
+      "signals": [
+        "pr_disclosure",
+        "sales_terms",
+        "sales_cta"
+      ]
+    }
+  ],
   "operationalWindowComplete": true,
   "sentHistoryTruncated": true,
   "truncatedHistory": {
@@ -41,13 +78,13 @@
         {
           "type": "engagementRate",
           "name": "Eng. Rate",
-          "value": 0,
+          "value": 50,
           "unit": "percentage"
         },
         {
           "type": "views",
           "name": "Views",
-          "value": 2,
+          "value": 8,
           "unit": "count"
         },
         {
@@ -71,11 +108,11 @@
         {
           "type": "reach",
           "name": "Reach",
-          "value": 0,
+          "value": 2,
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.634Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa61",
@@ -100,13 +137,13 @@
         {
           "type": "engagementRate",
           "name": "Eng. Rate",
-          "value": 100,
+          "value": 33.33,
           "unit": "percentage"
         },
         {
           "type": "views",
           "name": "Views",
-          "value": 1,
+          "value": 6,
           "unit": "count"
         },
         {
@@ -130,11 +167,11 @@
         {
           "type": "reach",
           "name": "Reach",
-          "value": 1,
+          "value": 3,
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.574Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5b",
@@ -159,13 +196,13 @@
         {
           "type": "engagementRate",
           "name": "Eng. Rate",
-          "value": 0,
+          "value": 33.33,
           "unit": "percentage"
         },
         {
           "type": "views",
           "name": "Views",
-          "value": 2,
+          "value": 7,
           "unit": "count"
         },
         {
@@ -189,11 +226,11 @@
         {
           "type": "reach",
           "name": "Reach",
-          "value": 0,
+          "value": 3,
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.631Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6afb9d63a305dc03928dd584",
@@ -252,7 +289,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.588Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6afb9d63a305dc03928dd58f",
@@ -311,7 +348,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.638Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6afb9d63a305dc03928dd589",
@@ -370,7 +407,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.605Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a4",
@@ -429,7 +466,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.597Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a2",
@@ -488,7 +525,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.572Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6aeaf550ef5a982328fc7ec2",
@@ -547,7 +584,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.599Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6aeaf51ca51e652fc60f1f17",
@@ -606,7 +643,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.636Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6aeaf4eba782735f7a0360df",
@@ -665,7 +702,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.676Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.791Z"
     },
     {
       "id": "6aeaf4b5ef5a982328fc48fd",
@@ -724,7 +761,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.601Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac360b47a188a29442c86",
@@ -783,7 +820,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.608Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac3410c0aaec24f8ce1cc",
@@ -842,7 +879,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.570Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac31c2b55264570845bd0",
@@ -901,7 +938,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.640Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac21cd5527ec467e91627",
@@ -960,7 +997,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.674Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac1e301c5326be3d0e8ef",
@@ -1019,7 +1056,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.615Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6aeac190524288c676b3d3f6",
@@ -1078,7 +1115,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-01T00:21:04.621Z"
+      "metricsUpdatedAt": "2026-12-01T12:49:13.792Z"
     },
     {
       "id": "6ae6053ef358b484b5843c75",
@@ -5912,18 +5949,18 @@
   "continuity": {
     "lane": "sena_instagram",
     "expectedTimeJst": "20:30",
-    "evaluatedAt": "2026-12-01T04:05:16.774Z",
+    "evaluatedAt": "2026-12-01T23:38:58.148Z",
     "mutationAllowed": false,
     "status": "action_required",
     "ok": false,
     "cadence": "three_posts_daily",
     "batchSize": 3,
-    "expectedPublicationDueAt": "2026-12-01T11:30:00.000Z",
+    "expectedPublicationDueAt": "2026-12-02T11:30:00.000Z",
     "todayPublicationStatus": "not_due_for_verification",
     "publishedIds": [],
     "publishedUrls": [],
     "futureDates": [],
-    "nextBatchDate": "2026-12-01",
+    "nextBatchDate": "2026-12-02",
     "errors": [
       "next_batch_reservation_unverified"
     ],
@@ -5932,5 +5969,5 @@
     ],
     "note": "Sequential publication, not atomic. No catch-up/replacement is authorized by missing observations."
   },
-  "workflowRunId": "46573180950"
+  "workflowRunId": "46771740783"
 }
