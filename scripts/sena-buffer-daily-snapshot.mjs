@@ -18,6 +18,23 @@ export async function queryBuffer(key, query, variables = {}, transport = fetch)
   return result.data;
 }
 
+export function detectCommercialGateViolations(sent, now = new Date()) {
+  const cutoff = now.getTime() - 48 * 60 * 60 * 1000;
+  return sent.flatMap(post => {
+    const observedAt = Date.parse(post.sentAt || post.dueAt || '');
+    if (!Number.isFinite(observedAt) || observedAt < cutoff || observedAt > now.getTime() + 5 * 60 * 1000) return [];
+    const text = String(post.text || '');
+    const signals = [
+      /(^|\n)\s*#PR(?:\s|$)/i.test(text) && 'pr_disclosure',
+      /(無料体験|クーポン|\d+\s*%\s*OFF|月額|年額)/i.test(text) && 'sales_terms',
+      /(リンクはThreads|公式で確認|気になる人は)/i.test(text) && 'sales_cta',
+    ].filter(Boolean);
+    if (!signals.length || (signals.length === 1 && signals[0] !== 'pr_disclosure')) return [];
+    return [{id:post.id,sentAt:post.sentAt || null,dueAt:post.dueAt || null,
+      externalLink:post.externalLink || null,signals}];
+  });
+}
+
 export function buildSnapshot(channel, data, now = new Date()) {
   if (channel.id !== SENA_CHANNEL_ID || String(channel.service).toLowerCase() !== 'instagram' ||
       ![channel.name, channel.displayName].includes(HANDLE)) throw Error('Exact SENA identity required');
@@ -44,8 +61,12 @@ export function buildSnapshot(channel, data, now = new Date()) {
   }
   const tokyoDate = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
   const inventoryComplete = Object.keys(truncatedHistory).length === 0;
+  const commercialGateViolations = detectCommercialGateViolations(lists.sent, now);
   return {
     capturedAt:now.toISOString(), tokyoDate, readOnly:true, inventoryComplete,
+    commercialGateViolated:commercialGateViolations.length > 0,
+    commercialGateViolationCount:commercialGateViolations.length,
+    commercialGateViolations,
     operationalWindowComplete:true, sentHistoryTruncated:truncatedHistory.sent===true, truncatedHistory,
     channel:{id:channel.id,name:channel.name,displayName:channel.displayName,
       isDisconnected:channel.isDisconnected,isLocked:channel.isLocked,isQueuePaused:channel.isQueuePaused},
@@ -92,8 +113,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const body = JSON.stringify(snapshot,null,2)+'\n';
   await writeFile('analytics/sena-buffer-latest.json',body);
   await writeFile(`analytics/sena-buffer-history/${snapshot.tokyoDate}.json`,body);
-  console.log(JSON.stringify({ok:snapshot.channelAvailable && snapshot.failed.length===0 && snapshot.continuity.ok!==false,capturedAt:snapshot.capturedAt,
-    inventoryComplete:snapshot.inventoryComplete,sent:snapshot.sent.length,failed:snapshot.failed.length,scheduled:snapshot.scheduled.length}));
-  if (!snapshot.channelAvailable || snapshot.failed.length || snapshot.continuity.ok===false) process.exitCode=2;
+  console.log(JSON.stringify({ok:snapshot.channelAvailable && snapshot.failed.length===0 && snapshot.continuity.ok!==false && !snapshot.commercialGateViolated,capturedAt:snapshot.capturedAt,
+    inventoryComplete:snapshot.inventoryComplete,sent:snapshot.sent.length,failed:snapshot.failed.length,scheduled:snapshot.scheduled.length,
+    commercialGateViolationCount:snapshot.commercialGateViolationCount}));
+  if (!snapshot.channelAvailable || snapshot.failed.length || snapshot.continuity.ok===false || snapshot.commercialGateViolated) process.exitCode=2;
 }
 
