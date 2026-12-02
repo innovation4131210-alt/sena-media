@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T11:56:40.014Z",
+  "checkedAt": "2026-12-02T23:23:12.757Z",
   "readOnly": true,
   "connections": [
     {
@@ -1816,13 +1816,13 @@
     "sena_instagram": {
       "lane": "sena_instagram",
       "expectedTimeJst": "20:30",
-      "evaluatedAt": "2026-12-02T11:56:40.014Z",
+      "evaluatedAt": "2026-12-02T23:23:12.757Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
       "cadence": "three_posts_daily",
       "batchSize": 3,
-      "expectedPublicationDueAt": "2026-12-02T11:30:00.000Z",
+      "expectedPublicationDueAt": "2026-12-03T11:30:00.000Z",
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
@@ -1839,20 +1839,19 @@
     "mio_threads": {
       "lane": "mio_threads",
       "expectedTimeJst": "19:00",
-      "evaluatedAt": "2026-12-02T11:56:40.014Z",
+      "evaluatedAt": "2026-12-02T23:23:12.757Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-02T10:00:00.000Z",
+      "expectedPublicationDueAt": "2026-12-03T10:00:00.000Z",
       "publicationGraceMinutes": 60,
-      "todayPublicationStatus": "unverified_after_grace",
+      "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2026-12-03",
+      "firstUnverifiedDate": "2026-12-04",
       "errors": [
-        "expected_publication_unverified",
         "next_day_reservation_unverified"
       ],
       "warnings": [
@@ -1863,18 +1862,18 @@
     "sena_threads": {
       "lane": "sena_threads",
       "expectedTimeJst": "20:10",
-      "evaluatedAt": "2026-12-02T11:56:40.014Z",
+      "evaluatedAt": "2026-12-02T23:23:12.757Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-02T11:10:00.000Z",
+      "expectedPublicationDueAt": "2026-12-03T11:10:00.000Z",
       "publicationGraceMinutes": 60,
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2026-12-03",
+      "firstUnverifiedDate": "2026-12-04",
       "errors": [
         "next_day_reservation_unverified"
       ],
