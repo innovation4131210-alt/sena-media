@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T15:07:54.659Z",
+  "updatedAt": "2026-12-03T22:48:21.402Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 9,
@@ -795,12 +795,115 @@
     "channelName": "mio_ai_life_jp",
     "scheduledCount": 0,
     "verifiedVisualCount": 0,
-    "verifiedAt": "2026-12-03T15:07:54.659Z"
+    "recentSentCount": 20,
+    "recentSent": [
+      {
+        "bufferPostId": "6b05d14a8139694e4848f4c4",
+        "sentAt": "2026-12-01T23:02:44.669Z",
+        "externalLink": "https://x.com/1450766167/status/2127901238377214275"
+      },
+      {
+        "bufferPostId": "6b05d0f1b488d11ee11f19c9",
+        "sentAt": "2026-11-30T23:02:50.890Z",
+        "externalLink": "https://x.com/1450766167/status/2127538876528959972"
+      },
+      {
+        "bufferPostId": "6b05d0a8b488d11ee11efc6b",
+        "sentAt": "2026-11-29T23:01:41.153Z",
+        "externalLink": "https://x.com/1450766167/status/2127176196236411385"
+      },
+      {
+        "bufferPostId": "6b0544097ab5fcce3e84ea1f",
+        "sentAt": "2026-11-28T23:01:29.942Z",
+        "externalLink": "https://x.com/1450766167/status/2126813761306538386"
+      },
+      {
+        "bufferPostId": "6b0af5fbdf06f0053f5f6d51",
+        "sentAt": "2026-11-28T15:40:43.776Z",
+        "externalLink": "https://x.com/1450766167/status/2126702838671651098"
+      },
+      {
+        "bufferPostId": "6b0543b0db8b661cdbebfef2",
+        "sentAt": "2026-11-27T23:01:33.148Z",
+        "externalLink": "https://x.com/1450766167/status/2126451386812354722"
+      },
+      {
+        "bufferPostId": "6b05436fa2c12594c426b2a9",
+        "sentAt": "2026-11-26T23:01:27.353Z",
+        "externalLink": "https://x.com/1450766167/status/2126088974754038048"
+      },
+      {
+        "bufferPostId": "6b0413ac45095b0d640be478",
+        "sentAt": "2026-11-25T23:02:15.693Z",
+        "externalLink": "https://x.com/1450766167/status/2125726789594988691"
+      },
+      {
+        "bufferPostId": "6b04132dd8f624feb5772166",
+        "sentAt": "2026-11-24T23:01:49.352Z",
+        "externalLink": "https://x.com/1450766167/status/2125364291205206469"
+      },
+      {
+        "bufferPostId": "6b0412d9580f8642a51af36e",
+        "sentAt": "2026-11-24T10:30:21.251Z",
+        "externalLink": "https://x.com/1450766167/status/2125175178405556572"
+      },
+      {
+        "bufferPostId": "6b041265ce0a839707be8156",
+        "sentAt": "2026-11-23T23:01:01.602Z",
+        "externalLink": "https://x.com/1450766167/status/2125001703090950243"
+      },
+      {
+        "bufferPostId": "6afee4bdcc20bf12a2a9ed19",
+        "sentAt": "2026-11-23T10:30:48.647Z",
+        "externalLink": "https://x.com/1450766167/status/2124812905799385561"
+      },
+      {
+        "bufferPostId": "6afee4a893a3905b2ba891fc",
+        "sentAt": "2026-11-22T23:01:03.748Z",
+        "externalLink": "https://x.com/1450766167/status/2124639324800975300"
+      },
+      {
+        "bufferPostId": "6b02dc8a4c65a30aa77a11fd",
+        "sentAt": "2026-11-22T12:45:03.334Z",
+        "externalLink": "https://x.com/1450766167/status/2124484300842176860"
+      },
+      {
+        "bufferPostId": "6afee492b26201063e7faf50",
+        "sentAt": "2026-11-22T10:30:19.367Z",
+        "externalLink": "https://x.com/1450766167/status/2124450395141419347"
+      },
+      {
+        "bufferPostId": "6afee44c9fce2b9ca5f60c9d",
+        "sentAt": "2026-11-21T23:01:20.890Z",
+        "externalLink": "https://x.com/1450766167/status/2124277008645398702"
+      },
+      {
+        "bufferPostId": "6afee4242559ada8451f0f18",
+        "sentAt": "2026-11-21T10:30:37.114Z",
+        "externalLink": "https://x.com/1450766167/status/2124088081695322308"
+      },
+      {
+        "bufferPostId": "6afee3e49e47df609816167f",
+        "sentAt": "2026-11-20T23:01:49.049Z",
+        "externalLink": "https://x.com/1450766167/status/2123914739159888142"
+      },
+      {
+        "bufferPostId": "6afc5f0738b719f47a029595",
+        "sentAt": "2026-11-20T10:30:45.230Z",
+        "externalLink": "https://x.com/1450766167/status/2123725727883215223"
+      },
+      {
+        "bufferPostId": "6affb7b75e441260d1cdd728",
+        "sentAt": "2026-11-20T03:30:22.375Z",
+        "externalLink": "https://x.com/1450766167/status/2123619935381238039"
+      }
+    ],
+    "verifiedAt": "2026-12-03T22:48:21.402Z"
   },
   "refillReason": "Bridge Oct 10-12 after repeated successful owner runs produced no pending approved intents; use only unique QC-accepted existing visuals, then return normal replenishment to the MIO photo-production owner.",
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-03T15:07:54.659Z",
+    "checkedAt": "2026-12-03T22:48:21.402Z",
     "status": "exhausted",
     "ok": false,
     "severity": "error",
