@@ -1,45 +1,11 @@
 {
-  "capturedAt": "2026-12-02T23:23:11.924Z",
-  "tokyoDate": "2026-12-03",
+  "capturedAt": "2026-12-03T16:00:28.769Z",
+  "tokyoDate": "2026-12-04",
   "readOnly": true,
   "inventoryComplete": false,
-  "commercialGateViolated": true,
-  "commercialGateViolationCount": 3,
-  "commercialGateViolations": [
-    {
-      "id": "6b0e12f09931ce840d1aaa5e",
-      "sentAt": "2026-11-30T23:48:42.000Z",
-      "dueAt": "2026-11-30T23:48:42.000Z",
-      "externalLink": "https://www.instagram.com/p/DgYnxb4jutv/",
-      "signals": [
-        "pr_disclosure",
-        "sales_terms",
-        "sales_cta"
-      ]
-    },
-    {
-      "id": "6b0e12f09931ce840d1aaa61",
-      "sentAt": "2026-11-30T23:48:18.000Z",
-      "dueAt": "2026-11-30T23:48:18.000Z",
-      "externalLink": "https://www.instagram.com/p/DgYnujODoyV/",
-      "signals": [
-        "pr_disclosure",
-        "sales_terms",
-        "sales_cta"
-      ]
-    },
-    {
-      "id": "6b0e12f09931ce840d1aaa5b",
-      "sentAt": "2026-11-30T23:47:57.000Z",
-      "dueAt": "2026-11-30T23:47:57.000Z",
-      "externalLink": "https://www.instagram.com/p/DgYnsJ3DhLc/",
-      "signals": [
-        "pr_disclosure",
-        "sales_terms",
-        "sales_cta"
-      ]
-    }
-  ],
+  "commercialGateViolated": false,
+  "commercialGateViolationCount": 0,
+  "commercialGateViolations": [],
   "operationalWindowComplete": true,
   "sentHistoryTruncated": true,
   "truncatedHistory": {
@@ -66,7 +32,7 @@
         {
           "type": "reactions",
           "name": "Reactions",
-          "value": 1,
+          "value": 2,
           "unit": "count"
         },
         {
@@ -78,13 +44,13 @@
         {
           "type": "engagementRate",
           "name": "Eng. Rate",
-          "value": 50,
+          "value": 66.67,
           "unit": "percentage"
         },
         {
           "type": "views",
           "name": "Views",
-          "value": 8,
+          "value": 10,
           "unit": "count"
         },
         {
@@ -108,11 +74,11 @@
         {
           "type": "reach",
           "name": "Reach",
-          "value": 2,
+          "value": 3,
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.933Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa61",
@@ -171,7 +137,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5b",
@@ -230,7 +196,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6afb9d63a305dc03928dd584",
@@ -289,7 +255,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6afb9d63a305dc03928dd58f",
@@ -348,7 +314,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6afb9d63a305dc03928dd589",
@@ -407,7 +373,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a4",
@@ -466,7 +432,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a2",
@@ -525,7 +491,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeaf550ef5a982328fc7ec2",
@@ -584,7 +550,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeaf51ca51e652fc60f1f17",
@@ -643,7 +609,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeaf4eba782735f7a0360df",
@@ -702,7 +668,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeaf4b5ef5a982328fc48fd",
@@ -761,7 +727,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac360b47a188a29442c86",
@@ -820,7 +786,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac3410c0aaec24f8ce1cc",
@@ -879,7 +845,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac31c2b55264570845bd0",
@@ -938,7 +904,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac21cd5527ec467e91627",
@@ -997,7 +963,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.676Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac1e301c5326be3d0e8ef",
@@ -1056,7 +1022,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.677Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6aeac190524288c676b3d3f6",
@@ -1115,7 +1081,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T11:49:22.677Z"
+      "metricsUpdatedAt": "2026-12-03T10:49:31.934Z"
     },
     {
       "id": "6ae6053ef358b484b5843c75",
@@ -1174,7 +1140,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.969Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.745Z"
     },
     {
       "id": "6ae60504be4ba0e3669b6036",
@@ -1233,7 +1199,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.956Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.802Z"
     },
     {
       "id": "6ae604b69aa2e4d9f47100d5",
@@ -1292,7 +1258,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.934Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.765Z"
     },
     {
       "id": "6ae1e6ef768df719cebd3f4a",
@@ -1351,7 +1317,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.999Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.741Z"
     },
     {
       "id": "6ae1e6ee63bb1a485a2dac45",
@@ -1410,7 +1376,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.940Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.769Z"
     },
     {
       "id": "6ae1e6edf8d0c164b1647744",
@@ -1469,7 +1435,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.953Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.738Z"
     },
     {
       "id": "6adf04dc4efc89efde65ad72",
@@ -1528,7 +1494,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:14.001Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.763Z"
     },
     {
       "id": "6adf04dbc826641420e228a2",
@@ -1587,7 +1553,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.992Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.793Z"
     },
     {
       "id": "6adf04da4efc89efde65ad10",
@@ -1646,7 +1612,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.994Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.756Z"
     },
     {
       "id": "6add48fa98a2969fb6c6b8ba",
@@ -1705,7 +1671,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.922Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.784Z"
     },
     {
       "id": "6add48b0b9e8ba611cf514f3",
@@ -1764,7 +1730,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.947Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.816Z"
     },
     {
       "id": "6add4873ba0b93d831ee761a",
@@ -1823,7 +1789,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.932Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.760Z"
     },
     {
       "id": "6adbf667bd33ce99c3f7fe31",
@@ -1882,7 +1848,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.908Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.800Z"
     },
     {
       "id": "6adbf6678b3d437ddc90d502",
@@ -1941,7 +1907,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.951Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.796Z"
     },
     {
       "id": "6adbf666e4be8a4d863044dc",
@@ -2000,7 +1966,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.897Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.739Z"
     },
     {
       "id": "6ada7eaaaa18e1c19384b482",
@@ -2059,7 +2025,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.912Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.732Z"
     },
     {
       "id": "6ada7ea965d602339aedd0e5",
@@ -2118,7 +2084,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.971Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.805Z"
     },
     {
       "id": "6ada7ea79daa164787693676",
@@ -2177,7 +2143,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.915Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.787Z"
     },
     {
       "id": "6ad93be38039195b12f690af",
@@ -2236,7 +2202,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.997Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.734Z"
     },
     {
       "id": "6ad93be2bf7db4fc622f1c3c",
@@ -2295,7 +2261,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.935Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.779Z"
     },
     {
       "id": "6ad93be124f3eb98a4dc27c2",
@@ -2354,7 +2320,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.927Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.814Z"
     },
     {
       "id": "6ad89f1bfe0d0b602283b406",
@@ -2413,7 +2379,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-02T00:21:13.900Z"
+      "metricsUpdatedAt": "2026-12-03T00:21:23.749Z"
     },
     {
       "id": "6ad89f1b3021c1ef52b1f687",
@@ -5949,18 +5915,18 @@
   "continuity": {
     "lane": "sena_instagram",
     "expectedTimeJst": "20:30",
-    "evaluatedAt": "2026-12-02T23:23:11.924Z",
+    "evaluatedAt": "2026-12-03T16:00:28.769Z",
     "mutationAllowed": false,
     "status": "action_required",
     "ok": false,
     "cadence": "three_posts_daily",
     "batchSize": 3,
-    "expectedPublicationDueAt": "2026-12-03T11:30:00.000Z",
+    "expectedPublicationDueAt": "2026-12-04T11:30:00.000Z",
     "todayPublicationStatus": "not_due_for_verification",
     "publishedIds": [],
     "publishedUrls": [],
     "futureDates": [],
-    "nextBatchDate": "2026-12-03",
+    "nextBatchDate": "2026-12-04",
     "errors": [
       "next_batch_reservation_unverified"
     ],
@@ -5969,5 +5935,5 @@
     ],
     "note": "Sequential publication, not atomic. No catch-up/replacement is authorized by missing observations."
   },
-  "workflowRunId": "46994102536"
+  "workflowRunId": "47145367465"
 }
