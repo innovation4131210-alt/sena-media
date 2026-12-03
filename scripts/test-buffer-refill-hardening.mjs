@@ -71,6 +71,15 @@ for(const [file,handle,id,service] of lanes){
    assert.equal(r.queue.inventoryHealth.status,'low_coverage');assert.equal(r.queue.inventoryHealth.futureScheduledCount,1);
   });
  }
+ if(file==='x-buffer-mio-refill.mjs'){
+  await check('recent sent IDs and public links are persisted without mutation',async()=>{
+   const sent=row({status:'sent',sentAt:'2030-10-03T03:16:00.000Z',externalLink:'https://x.com/mio_ai_life_jp/status/123'});
+   const r=await harness({rows:[sent],queue:{policy:{enabled:true,visualRequired:true},posts:[]}});
+   assert.ifError(r.error);assert.equal(r.mutations,0);
+   assert.equal(r.queue.lastRun.recentSentCount,1);
+   assert.deepEqual(r.queue.lastRun.recentSent,[{bufferPostId:'post-1',sentAt:'2030-10-03T03:16:00.000Z',externalLink:'https://x.com/mio_ai_life_jp/status/123'}]);
+  });
+ }
  if(file==='x-buffer-sena-refill.mjs'){
   await check('existing scheduled text-only item fails closed',async()=>{const r=await harness({rows:[row({assets:[]})]});assert.match(r.error.message,/Visual-first policy violation/);assert.equal(r.mutations,0)});
   await check('missing mediaUrl goes to visual hold without creating',async()=>{const r=await harness({queue:{policy:{enabled:true,visualRequired:true},posts:[{...target,mediaUrl:null}]}});assert.ifError(r.error);assert.equal(r.mutations,0);assert.equal(r.queue.posts[0].status,'held_visual_required')});
