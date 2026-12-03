@@ -237,12 +237,23 @@ async function main() {
   }
 
   const checkedAt=new Date().toISOString();
+  const recentSent=existing
+    .filter(p=>p.status==="sent" && Number.isFinite(Date.parse(p.sentAt ?? p.dueAt ?? "")))
+    .sort((a,b)=>Date.parse(b.sentAt ?? b.dueAt)-Date.parse(a.sentAt ?? a.dueAt))
+    .slice(0,20)
+    .map(p=>({
+      bufferPostId:p.id,
+      sentAt:p.sentAt ?? p.dueAt ?? null,
+      externalLink:p.externalLink ?? null
+    }));
   queue.updatedAt=checkedAt;
   queue.lastRun={
     channelId:channel.id,
     channelName:channel.name,
     scheduledCount,
     verifiedVisualCount:existing.filter(p=>p.status==="scheduled" && hasVisualAsset(p)).length,
+    recentSentCount:recentSent.length,
+    recentSent,
     verifiedAt:checkedAt
   };
   queue.inventoryHealth = evaluateXInventoryHealth(queue, existing, checkedAt);
