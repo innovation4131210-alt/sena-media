@@ -1,5 +1,6 @@
 import {evaluateContinuity} from './lib/posting-continuity.mjs';
-import {mkdir, writeFile} from 'node:fs/promises';
+import {mkdir, readFile, writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 
 export const SENA_CHANNEL_ID = '6aa72524ea19ca0bde39313c';
@@ -32,6 +33,24 @@ export function detectCommercialGateViolations(sent, now = new Date()) {
     if (!signals.length || (signals.length === 1 && signals[0] !== 'pr_disclosure')) return [];
     return [{id:post.id,sentAt:post.sentAt || null,dueAt:post.dueAt || null,
       externalLink:post.externalLink || null,signals}];
+  });
+}
+
+export function detectSentTextChanges(previousSent = [], currentSent = []) {
+  const previousById = new Map(previousSent.filter(post => post?.id).map(post => [post.id, String(post.text ?? '')]));
+  return currentSent.flatMap(post => {
+    if (!post?.id || !previousById.has(post.id)) return [];
+    const previousText = previousById.get(post.id);
+    const currentText = String(post.text ?? '');
+    if (previousText === currentText) return [];
+    const digest = value => createHash('sha256').update(value).digest('hex');
+    return [{
+      id: post.id,
+      sentAt: post.sentAt ?? null,
+      externalLink: post.externalLink ?? null,
+      previousTextSha256: digest(previousText),
+      currentTextSha256: digest(currentText),
+    }];
   });
 }
 
@@ -107,7 +126,17 @@ export async function collectSnapshot(key, transport = fetch, now = new Date()) 
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  let previousSnapshot = null;
+  try {
+    previousSnapshot = JSON.parse(await readFile('analytics/sena-buffer-latest.json', 'utf8'));
+  } catch (error) {
+    if (error?.code !== 'ENOENT') throw error;
+  }
   const snapshot = await collectSnapshot(process.env.BUFFER_API_KEY);
+  const sentTextChanges = detectSentTextChanges(previousSnapshot?.sent, snapshot.sent);
+  snapshot.sentTextChangeDetected = sentTextChanges.length > 0;
+  snapshot.sentTextChangeCount = sentTextChanges.length;
+  snapshot.sentTextChanges = sentTextChanges;
   snapshot.workflowRunId = process.env.GITHUB_RUN_ID || null;
   await mkdir('analytics/sena-buffer-history', {recursive:true});
   const body = JSON.stringify(snapshot,null,2)+'\n';
@@ -115,7 +144,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   await writeFile(`analytics/sena-buffer-history/${snapshot.tokyoDate}.json`,body);
   console.log(JSON.stringify({ok:snapshot.channelAvailable && snapshot.failed.length===0 && snapshot.continuity.ok!==false && !snapshot.commercialGateViolated,capturedAt:snapshot.capturedAt,
     inventoryComplete:snapshot.inventoryComplete,sent:snapshot.sent.length,failed:snapshot.failed.length,scheduled:snapshot.scheduled.length,
-    commercialGateViolationCount:snapshot.commercialGateViolationCount}));
-  if (!snapshot.channelAvailable || snapshot.failed.length || snapshot.continuity.ok===false || snapshot.commercialGateViolated) process.exitCode=2;
+    commercialGateViolationCount:snapshot.commercialGateViolationCount,sentTextChangeCount:snapshot.sentTextChangeCount}));
+  if (!snapshot.channelAvailable || snapshot.failed.length || snapshot.continuity.ok===false || snapshot.commercialGateViolated || snapshot.sentTextChangeDetected) process.exitCode=2;
 }
 
