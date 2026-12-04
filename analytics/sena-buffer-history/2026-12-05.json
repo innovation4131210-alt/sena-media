@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T21:34:29.363Z",
+  "capturedAt": "2026-12-04T23:35:37.487Z",
   "tokyoDate": "2026-12-05",
   "readOnly": true,
   "inventoryComplete": false,
@@ -5915,7 +5915,7 @@
   "continuity": {
     "lane": "sena_instagram",
     "expectedTimeJst": "20:30",
-    "evaluatedAt": "2026-12-04T21:34:29.363Z",
+    "evaluatedAt": "2026-12-04T23:35:37.487Z",
     "mutationAllowed": false,
     "status": "action_required",
     "ok": false,
@@ -5935,5 +5935,8 @@
     ],
     "note": "Sequential publication, not atomic. No catch-up/replacement is authorized by missing observations."
   },
-  "workflowRunId": "47429914132"
+  "sentTextChangeDetected": false,
+  "sentTextChangeCount": 0,
+  "sentTextChanges": [],
+  "workflowRunId": "47447967286"
 }
