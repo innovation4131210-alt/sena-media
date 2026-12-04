@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T16:00:32.945Z",
+  "checkedAt": "2026-12-04T21:34:30.165Z",
   "readOnly": true,
   "connections": [
     {
@@ -29,9 +29,17 @@
           "historyTruncated": false,
           "knownMioXPostPresent": false,
           "counts": {
-            "sent": 54
+            "sent": 55
           },
           "posts": [
+            {
+              "id": "6b12ac44e34d18a08ef12635",
+              "status": "sent",
+              "dueAt": "2026-12-04T12:03:29.000Z",
+              "sentAt": "2026-12-04T12:03:29.000Z",
+              "externalLink": "https://www.threads.com/@sena.virtual.studio/post/DghqQHPDn-L",
+              "textHash": "615767f8ee6a77414ecd697ef770395bd25693ebca5b14833d37d8d585dab111"
+            },
             {
               "id": "6b1171870db5530bcb600332",
               "status": "sent",
@@ -478,10 +486,18 @@
           "historyTruncated": false,
           "knownMioXPostPresent": false,
           "counts": {
-            "sent": 64,
+            "sent": 65,
             "draft": 1
           },
           "posts": [
+            {
+              "id": "6b12ac2ac618b8e4d81a9482",
+              "status": "sent",
+              "dueAt": "2026-12-04T12:03:05.000Z",
+              "sentAt": "2026-12-04T12:03:05.000Z",
+              "externalLink": "https://www.threads.com/@mio.ai_life/post/DghqNJcDlP1",
+              "textHash": "3c285fadde332df98f5ed5b4f0e5cd043092e6e8d2dbe3330db730dafe8bb879"
+            },
             {
               "id": "6b117132569c857092e2e271",
               "status": "sent",
@@ -1026,7 +1042,7 @@
               "dueAt": "2026-11-30T23:48:42.000Z",
               "sentAt": "2026-11-30T23:48:42.000Z",
               "externalLink": "https://www.instagram.com/p/DgYnxb4jutv/",
-              "textHash": "8aa59bc7f2e21d11fb2cd12a2e2940ab6e5a60ac03b3c40fb6c1f42cf055a52e"
+              "textHash": "cdddb8fde399abf214d508da2db752901c90fb458f15d9962a34cc55f1bea0e1"
             },
             {
               "id": "6b0e12f09931ce840d1aaa61",
@@ -1832,18 +1848,18 @@
     "sena_instagram": {
       "lane": "sena_instagram",
       "expectedTimeJst": "20:30",
-      "evaluatedAt": "2026-12-03T16:00:32.945Z",
+      "evaluatedAt": "2026-12-04T21:34:30.165Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
       "cadence": "three_posts_daily",
       "batchSize": 3,
-      "expectedPublicationDueAt": "2026-12-04T11:30:00.000Z",
+      "expectedPublicationDueAt": "2026-12-05T11:30:00.000Z",
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
-      "nextBatchDate": "2026-12-04",
+      "nextBatchDate": "2026-12-05",
       "errors": [
         "next_batch_reservation_unverified"
       ],
@@ -1855,18 +1871,18 @@
     "mio_threads": {
       "lane": "mio_threads",
       "expectedTimeJst": "19:00",
-      "evaluatedAt": "2026-12-03T16:00:32.945Z",
+      "evaluatedAt": "2026-12-04T21:34:30.165Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-04T10:00:00.000Z",
+      "expectedPublicationDueAt": "2026-12-05T10:00:00.000Z",
       "publicationGraceMinutes": 60,
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2026-12-05",
+      "firstUnverifiedDate": "2026-12-06",
       "errors": [
         "next_day_reservation_unverified"
       ],
@@ -1878,18 +1894,18 @@
     "sena_threads": {
       "lane": "sena_threads",
       "expectedTimeJst": "20:10",
-      "evaluatedAt": "2026-12-03T16:00:32.945Z",
+      "evaluatedAt": "2026-12-04T21:34:30.165Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-04T11:10:00.000Z",
+      "expectedPublicationDueAt": "2026-12-05T11:10:00.000Z",
       "publicationGraceMinutes": 60,
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2026-12-05",
+      "firstUnverifiedDate": "2026-12-06",
       "errors": [
         "next_day_reservation_unverified"
       ],
