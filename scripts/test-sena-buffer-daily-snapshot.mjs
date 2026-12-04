@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {buildSnapshot,collectSnapshot,queryBuffer,SENA_CHANNEL_ID} from './sena-buffer-daily-snapshot.mjs';
+import {buildSnapshot,collectSnapshot,detectSentTextChanges,queryBuffer,SENA_CHANNEL_ID} from './sena-buffer-daily-snapshot.mjs';
 const channel={id:SENA_CHANNEL_ID,name:'sena.virtual.studio',service:'instagram',isDisconnected:false,isLocked:false,isQueuePaused:false};
 const connection=nodes=>({edges:nodes.map(node=>({node})),pageInfo:{hasNextPage:false}});
 const data={sent:connection([{id:'sent1',status:'sent',metrics:[{type:'reach',value:0}]},{id:'sent2',status:'sent',metrics:null}]),failed:connection([]),scheduled:connection([{id:'future1',status:'scheduled'}])};
@@ -16,6 +16,16 @@ check(()=>assert.throws(()=>buildSnapshot(channel,{...data,scheduled:{...data.sc
 check(()=>assert.throws(()=>buildSnapshot(channel,{...data,failed:{edges:[]}}),/Incomplete/));
 check(()=>assert.throws(()=>buildSnapshot(channel,{...data,scheduled:connection([{id:'sent1',status:'scheduled'}])}),/duplicate/));
 check(()=>assert.throws(()=>buildSnapshot(channel,{...data,failed:connection([{id:'bad',status:'sent'}])}),/Invalid/));
+check(()=>{
+  const changes=detectSentTextChanges(
+    [{id:'sent1',text:'coupon until Dec 17'}],
+    [{id:'sent1',text:'coupon until Dec 7',sentAt:'2026-12-01T00:00:00Z',externalLink:'https://example.invalid/post'}]
+  );
+  assert.equal(changes.length,1);assert.equal(changes[0].id,'sent1');
+  assert.equal(changes[0].previousTextSha256.length,64);assert.equal(changes[0].currentTextSha256.length,64);
+  assert.equal(JSON.stringify(changes).includes('coupon until'),false);
+});
+check(()=>assert.deepEqual(detectSentTextChanges([{id:'sent1',text:'same'}],[{id:'sent1',text:'same'}]),[]));
 await assert.rejects(queryBuffer('secret','mutation { deletePost }',{},()=>{throw Error('called');}),/Read-only/);passed++;
 await assert.rejects(collectSnapshot(''),/not configured/);passed++;
 await assert.rejects(queryBuffer('secret','query { account }',{},async()=>({ok:false,status:401})),/HTTP 401/);passed++;
