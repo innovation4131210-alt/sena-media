@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:01:34.121Z",
+  "updatedAt": "2026-12-05T20:41:15.853Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 9,
@@ -898,12 +898,12 @@
         "externalLink": "https://x.com/1450766167/status/2123619935381238039"
       }
     ],
-    "verifiedAt": "2026-12-05T08:01:34.121Z"
+    "verifiedAt": "2026-12-05T20:41:15.853Z"
   },
   "refillReason": "Bridge Oct 10-12 after repeated successful owner runs produced no pending approved intents; use only unique QC-accepted existing visuals, then return normal replenishment to the MIO photo-production owner.",
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-05T08:01:34.121Z",
+    "checkedAt": "2026-12-05T20:41:15.853Z",
     "status": "exhausted",
     "ok": false,
     "severity": "error",
