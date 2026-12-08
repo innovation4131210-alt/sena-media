@@ -1,7 +1,7 @@
 {
   "latest": {
-    "checkedAt": "2026-12-07T14:18:21+00:00",
-    "slot": "2026-12-07T20:30+09:00",
+    "checkedAt": "2026-12-08T01:46:08+00:00",
+    "slot": "2026-12-08T08:10+09:00",
     "ok": false,
     "contentId": null,
     "contentType": null,
@@ -11,23 +11,10 @@
     "externalLink": null,
     "warnings": [],
     "errors": [
-      "No sent or scheduled post found for slot 2026-12-07T20:30+09:00"
+      "No sent or scheduled post found for slot 2026-12-08T08:10+09:00"
     ]
   },
   "history": [
-    {
-      "checkedAt": "2026-10-20T16:45:56+00:00",
-      "slot": "2026-10-20T20:30+09:00",
-      "ok": true,
-      "contentId": "D21-PM",
-      "contentType": "作戦報告",
-      "bufferPostId": "6ad3b562e272c4918f974033",
-      "bufferStatus": "sent",
-      "sentAt": "2026-10-20T11:30:34.050Z",
-      "externalLink": "https://x.com/2104714619688554496/status/2112506756534354311",
-      "warnings": [],
-      "errors": []
-    },
     {
       "checkedAt": "2026-10-21T01:59:37+00:00",
       "slot": "2026-10-21T08:10+09:00",
@@ -1659,6 +1646,21 @@
       "warnings": [],
       "errors": [
         "No sent or scheduled post found for slot 2026-12-07T20:30+09:00"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-08T01:46:08+00:00",
+      "slot": "2026-12-08T08:10+09:00",
+      "ok": false,
+      "contentId": null,
+      "contentType": null,
+      "bufferPostId": null,
+      "bufferStatus": null,
+      "sentAt": null,
+      "externalLink": null,
+      "warnings": [],
+      "errors": [
+        "No sent or scheduled post found for slot 2026-12-08T08:10+09:00"
       ]
     }
   ]
