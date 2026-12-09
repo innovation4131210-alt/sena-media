@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-08T03:07:24.483Z",
-  "tokyoDate": "2026-12-08",
+  "capturedAt": "2026-12-09T00:15:51.814Z",
+  "tokyoDate": "2026-12-09",
   "readOnly": true,
   "inventoryComplete": false,
   "commercialGateViolated": false,
@@ -78,7 +78,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.340Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6b174db53f870d6918993292",
@@ -103,13 +103,13 @@
         {
           "type": "engagementRate",
           "name": "Eng. Rate",
-          "value": 100,
+          "value": 50,
           "unit": "percentage"
         },
         {
           "type": "views",
           "name": "Views",
-          "value": 1,
+          "value": 2,
           "unit": "count"
         },
         {
@@ -133,11 +133,11 @@
         {
           "type": "reach",
           "name": "Reach",
-          "value": 1,
+          "value": 2,
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.343Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6b174db53f870d69189932af",
@@ -196,7 +196,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.327Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5e",
@@ -255,7 +255,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.332Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa61",
@@ -314,7 +314,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.326Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5b",
@@ -373,7 +373,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.370Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6afb9d63a305dc03928dd584",
@@ -432,7 +432,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.337Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6afb9d63a305dc03928dd58f",
@@ -491,7 +491,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.309Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.485Z"
     },
     {
       "id": "6afb9d63a305dc03928dd589",
@@ -550,7 +550,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.333Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.486Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a4",
@@ -609,7 +609,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.374Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.486Z"
     },
     {
       "id": "6afb9d63a305dc03928dd5a2",
@@ -668,7 +668,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-08T00:22:13.323Z"
+      "metricsUpdatedAt": "2026-12-08T05:50:22.486Z"
     },
     {
       "id": "6aeaf550ef5a982328fc7ec2",
@@ -5927,18 +5927,18 @@
   "continuity": {
     "lane": "sena_instagram",
     "expectedTimeJst": "20:30",
-    "evaluatedAt": "2026-12-08T03:07:24.483Z",
+    "evaluatedAt": "2026-12-09T00:15:51.814Z",
     "mutationAllowed": false,
     "status": "action_required",
     "ok": false,
     "cadence": "three_posts_daily",
     "batchSize": 3,
-    "expectedPublicationDueAt": "2026-12-08T11:30:00.000Z",
+    "expectedPublicationDueAt": "2026-12-09T11:30:00.000Z",
     "todayPublicationStatus": "not_due_for_verification",
     "publishedIds": [],
     "publishedUrls": [],
     "futureDates": [],
-    "nextBatchDate": "2026-12-08",
+    "nextBatchDate": "2026-12-09",
     "errors": [
       "next_batch_reservation_unverified"
     ],
@@ -5950,5 +5950,5 @@
   "sentTextChangeDetected": false,
   "sentTextChangeCount": 0,
   "sentTextChanges": [],
-  "workflowRunId": "47976276590"
+  "workflowRunId": "48194403366"
 }
