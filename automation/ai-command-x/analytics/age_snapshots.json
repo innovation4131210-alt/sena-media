@@ -1,114 +1,43 @@
 {
   "schemaVersion": 3,
   "posts": {
-    "6af0cda39214322f6871d06f": {
-      "24": {
-        "snapshot": {
-          "contentId": "D43-PM",
-          "contentType": "note導線",
-          "experimentId": null,
-          "hookVariant": null,
-          "bufferPostId": "6af0cda39214322f6871d06f",
-          "sentAt": "2026-11-11T20:31:17+09:00",
-          "externalLink": "https://x.com/2104714619688554496/status/2120479470846968297",
-          "text": "試験でAIが止まったら、再試験までの変更を残す。\n\n元の入力、追加した資料、期待する結果の変更を分けて記録する。僕なら、前後の出力を並べ、何が効いたかを照合する。\n\n試験中の「できません」を整理する入り口に、切り分けの指示をどうぞ。\nhttps://note.com/ai_command/n/n465168c06f64",
-          "hasNoteLink": true,
-          "noteDestination": "free_B",
-          "linkEvidence": [
-            {
-              "originalUrl": "https://note.com/ai_command/n/n465168c06f64",
-              "finalUrl": "https://note.com/ai_command/n/n465168c06f64",
-              "status": "direct",
-              "destination": "free_B",
-              "checkedAt": "2026-11-12T19:18:57+00:00"
-            }
-          ],
-          "collectedAt": "2026-11-12T19:18:57+00:00",
-          "elapsedHours": 31.794,
-          "metricElapsedHours": 25.623,
-          "metricStatus": {
-            "impressions": "reported",
-            "likes": "missing",
-            "comments": "reported",
-            "reposts": "reported",
-            "quotes": "missing",
-            "clicks": "reported",
-            "saves": "missing"
-          },
-          "metricsUpdatedAt": "2026-11-12T13:08:40.993Z",
-          "impressions": 0.0,
-          "likes": null,
-          "comments": 0.0,
-          "reposts": 0.0,
-          "quotes": null,
-          "clicks": 0.0,
-          "saves": null,
-          "bufferEngagementRate": 0,
-          "interactionRatePct": null,
-          "clickRatePct": null,
-          "rawMetrics": {
-            "reactions": 0,
-            "comments": 0,
-            "engagementRate": 0,
-            "reposts": 0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        "observedAt": "2026-11-12T19:18:57+00:00",
-        "metricUpdatedAt": "2026-11-12T13:08:40.993Z",
-        "collectionElapsedHours": 31.794444444444444,
-        "metricElapsedHours": 25.62333138888889,
-        "freshnessLagHours": 6.171113055555555,
-        "status": "captured_delayed"
-      },
-      "72": {
-        "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
-        "metricUpdatedAt": "2026-11-30T18:11:50.536Z",
-        "collectionElapsedHours": 713.4575,
-        "metricElapsedHours": 462.6759822222222,
-        "freshnessLagHours": 250.78151777777776,
-        "status": "missed_metric_window"
-      }
-    },
     "6af25b07223aa16048d76b31": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-01T17:12:01.133Z",
-        "collectionElapsedHours": 697.6452777777778,
+        "collectionElapsedHours": 704.9844444444444,
         "metricElapsedHours": 469.86670361111106,
-        "freshnessLagHours": 227.77857416666671,
+        "freshnessLagHours": 235.11774083333336,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-01T17:12:01.133Z",
-        "collectionElapsedHours": 697.6452777777778,
+        "collectionElapsedHours": 704.9844444444444,
         "metricElapsedHours": 469.86670361111106,
-        "freshnessLagHours": 227.77857416666671,
+        "freshnessLagHours": 235.11774083333336,
         "status": "missed_metric_window"
       }
     },
     "6af11b57229bf05dafe59262": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-01T17:12:01.133Z",
-        "collectionElapsedHours": 701.8102777777777,
+        "collectionElapsedHours": 709.1494444444445,
         "metricElapsedHours": 474.0317036111111,
-        "freshnessLagHours": 227.77857416666666,
+        "freshnessLagHours": 235.11774083333341,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-01T17:12:01.133Z",
-        "collectionElapsedHours": 701.8102777777777,
+        "collectionElapsedHours": 709.1494444444445,
         "metricElapsedHours": 474.0317036111111,
-        "freshnessLagHours": 227.77857416666666,
+        "freshnessLagHours": 235.11774083333341,
         "status": "missed_metric_window"
       }
     },
@@ -175,254 +104,254 @@
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-01T17:12:01.133Z",
-        "collectionElapsedHours": 689.4666666666667,
+        "collectionElapsedHours": 696.8058333333333,
         "metricElapsedHours": 461.6880925,
-        "freshnessLagHours": 227.77857416666671,
+        "freshnessLagHours": 235.11774083333336,
         "status": "missed_metric_window"
       }
     },
     "6af389602b686bd66cf90798": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 673.6452777777778,
+        "collectionElapsedHours": 680.9844444444444,
         "metricElapsedHours": 468.86929055555555,
-        "freshnessLagHours": 204.77598722222223,
+        "freshnessLagHours": 212.11515388888887,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 673.6452777777778,
+        "collectionElapsedHours": 680.9844444444444,
         "metricElapsedHours": 468.86929055555555,
-        "freshnessLagHours": 204.77598722222223,
+        "freshnessLagHours": 212.11515388888887,
         "status": "missed_metric_window"
       }
     },
     "6af25b08b59b34913a42f643": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 677.8119444444444,
+        "collectionElapsedHours": 685.1511111111112,
         "metricElapsedHours": 473.03595722222224,
-        "freshnessLagHours": 204.77598722222217,
+        "freshnessLagHours": 212.11515388888893,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 677.8119444444444,
+        "collectionElapsedHours": 685.1511111111112,
         "metricElapsedHours": 473.03595722222224,
-        "freshnessLagHours": 204.77598722222217,
+        "freshnessLagHours": 212.11515388888893,
         "status": "missed_metric_window"
       }
     },
     "6af389601aebca664c3a4b77": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 665.4613888888889,
+        "collectionElapsedHours": 672.8005555555555,
         "metricElapsedHours": 460.6854016666667,
-        "freshnessLagHours": 204.77598722222223,
+        "freshnessLagHours": 212.11515388888887,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-02T16:12:10.446Z",
-        "collectionElapsedHours": 665.4613888888889,
+        "collectionElapsedHours": 672.8005555555555,
         "metricElapsedHours": 460.6854016666667,
-        "freshnessLagHours": 204.77598722222223,
+        "freshnessLagHours": 212.11515388888887,
         "status": "missed_metric_window"
       }
     },
     "6af4e341304f8985c468a6f1": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 649.6452777777778,
+        "collectionElapsedHours": 656.9844444444444,
         "metricElapsedHours": 467.87205222222224,
-        "freshnessLagHours": 181.77322555555554,
+        "freshnessLagHours": 189.11239222222218,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 649.6452777777778,
+        "collectionElapsedHours": 656.9844444444444,
         "metricElapsedHours": 467.87205222222224,
-        "freshnessLagHours": 181.77322555555554,
+        "freshnessLagHours": 189.11239222222218,
         "status": "missed_metric_window"
       }
     },
     "6af4e3413d8c751bfdf7fa5b": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 653.8119444444444,
+        "collectionElapsedHours": 661.1511111111112,
         "metricElapsedHours": 472.0387188888889,
-        "freshnessLagHours": 181.77322555555548,
+        "freshnessLagHours": 189.11239222222224,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 653.8119444444444,
+        "collectionElapsedHours": 661.1511111111112,
         "metricElapsedHours": 472.0387188888889,
-        "freshnessLagHours": 181.77322555555548,
+        "freshnessLagHours": 189.11239222222224,
         "status": "missed_metric_window"
       }
     },
     "6af4e342cb4c7286fdf67c62": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 641.4727777777778,
+        "collectionElapsedHours": 648.8119444444444,
         "metricElapsedHours": 459.6995522222222,
-        "freshnessLagHours": 181.77322555555554,
+        "freshnessLagHours": 189.11239222222218,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-03T15:12:20.388Z",
-        "collectionElapsedHours": 641.4727777777778,
+        "collectionElapsedHours": 648.8119444444444,
         "metricElapsedHours": 459.6995522222222,
-        "freshnessLagHours": 181.77322555555554,
+        "freshnessLagHours": 189.11239222222218,
         "status": "missed_metric_window"
       }
     },
     "6af6341f48a8bf93e42906b5": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 629.8113888888889,
+        "collectionElapsedHours": 637.1505555555556,
         "metricElapsedHours": 471.0409352777778,
-        "freshnessLagHours": 158.77045361111112,
+        "freshnessLagHours": 166.10962027777776,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 629.8113888888889,
+        "collectionElapsedHours": 637.1505555555556,
         "metricElapsedHours": 471.0409352777778,
-        "freshnessLagHours": 158.77045361111112,
+        "freshnessLagHours": 166.10962027777776,
         "status": "missed_metric_window"
       }
     },
     "6af6342048a8bf93e42906e2": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 617.4705555555555,
+        "collectionElapsedHours": 624.8097222222223,
         "metricElapsedHours": 458.70010194444444,
-        "freshnessLagHours": 158.77045361111107,
+        "freshnessLagHours": 166.10962027777782,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 617.4705555555555,
+        "collectionElapsedHours": 624.8097222222223,
         "metricElapsedHours": 458.70010194444444,
-        "freshnessLagHours": 158.77045361111107,
+        "freshnessLagHours": 166.10962027777782,
         "status": "missed_metric_window"
       }
     },
     "6af6341f446d978be7ec67e8": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 625.6447222222222,
+        "collectionElapsedHours": 632.9838888888889,
         "metricElapsedHours": 466.8742686111111,
-        "freshnessLagHours": 158.77045361111107,
+        "freshnessLagHours": 166.10962027777782,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-04T14:12:30.367Z",
-        "collectionElapsedHours": 625.6447222222222,
+        "collectionElapsedHours": 632.9838888888889,
         "metricElapsedHours": 466.8742686111111,
-        "freshnessLagHours": 158.77045361111107,
+        "freshnessLagHours": 166.10962027777782,
         "status": "missed_metric_window"
       }
     },
     "6af77fadbb36d00909cc060d": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 605.8113888888889,
+        "collectionElapsedHours": 613.1505555555556,
         "metricElapsedHours": 470.0436755555556,
-        "freshnessLagHours": 135.76771333333335,
+        "freshnessLagHours": 143.10688,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 605.8113888888889,
+        "collectionElapsedHours": 613.1505555555556,
         "metricElapsedHours": 470.0436755555556,
-        "freshnessLagHours": 135.76771333333335,
+        "freshnessLagHours": 143.10688,
         "status": "missed_metric_window"
       }
     },
     "6af77fad4b28296eb1176bd1": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 593.4644444444444,
+        "collectionElapsedHours": 600.8036111111111,
         "metricElapsedHours": 457.69673111111115,
-        "freshnessLagHours": 135.7677133333333,
+        "freshnessLagHours": 143.10687999999993,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 593.4644444444444,
+        "collectionElapsedHours": 600.8036111111111,
         "metricElapsedHours": 457.69673111111115,
-        "freshnessLagHours": 135.7677133333333,
+        "freshnessLagHours": 143.10687999999993,
         "status": "missed_metric_window"
       }
     },
     "6af77fad4b28296eb1176ba3": {
       "24": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 601.645,
+        "collectionElapsedHours": 608.9841666666666,
         "metricElapsedHours": 465.8772866666667,
-        "freshnessLagHours": 135.7677133333333,
+        "freshnessLagHours": 143.10687999999993,
         "status": "missed_metric_window"
       },
       "72": {
         "snapshot": null,
-        "observedAt": "2026-12-11T04:58:44+00:00",
+        "observedAt": "2026-12-11T12:19:05+00:00",
         "metricUpdatedAt": "2026-12-05T13:12:40.232Z",
-        "collectionElapsedHours": 601.645,
+        "collectionElapsedHours": 608.9841666666666,
         "metricElapsedHours": 465.8772866666667,
-        "freshnessLagHours": 135.7677133333333,
+        "freshnessLagHours": 143.10687999999993,
         "status": "missed_metric_window"
       }
     }
   },
-  "generatedAt": "2026-12-11T04:58:44+00:00"
+  "generatedAt": "2026-12-11T12:19:05+00:00"
 }
