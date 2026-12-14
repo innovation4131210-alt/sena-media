@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:39:50.008Z",
+  "updatedAt": "2026-12-14T03:50:36.965Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 10,
@@ -483,11 +483,11 @@
     "verifiedVisualCount": 8,
     "heldVisualRequiredCount": 0,
     "created": 0,
-    "verifiedAt": "2026-12-13T04:39:50.008Z"
+    "verifiedAt": "2026-12-14T03:50:36.965Z"
   },
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-13T04:39:50.008Z",
+    "checkedAt": "2026-12-14T03:50:36.965Z",
     "status": "source_exhausted",
     "ok": false,
     "severity": "warning",
@@ -502,8 +502,8 @@
     "historicalScheduledCount": 35,
     "overdueProviderScheduledCount": 0,
     "invalidProviderScheduledCount": 0,
-    "nextScheduledAt": "2026-12-13T10:40:00.000Z",
-    "lastScheduledAt": "2026-12-16T23:10:00.000Z",
+    "nextScheduledAt": "2026-12-14T10:40:00.000Z",
+    "lastScheduledAt": "2026-12-17T23:10:00.000Z",
     "largestGapHours": 12.5,
     "thresholds": {
       "minimumFutureScheduled": 3,
