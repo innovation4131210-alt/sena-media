@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:59:09+00:00",
+  "generatedAt": "2026-12-14T20:04:43+00:00",
   "schemaVersion": 2,
   "notePurchases": null,
   "noteRevenueJpy": null,
@@ -11,7 +11,7 @@
     "channelName": "ai_command_jp"
   },
   "lookbackDays": 30,
-  "postCount": 7,
+  "postCount": 6,
   "posts": [
     {
       "contentId": "D48-PM",
@@ -30,11 +30,11 @@
           "finalUrl": "https://note.com/ai_command/n/n29d46a1b4341",
           "status": "direct",
           "destination": "free_A",
-          "checkedAt": "2026-12-14T10:59:09+00:00"
+          "checkedAt": "2026-12-14T20:04:43+00:00"
         }
       ],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 671.471,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 680.564,
       "metricElapsedHours": 457.696,
       "metricStatus": {
         "impressions": "reported",
@@ -77,8 +77,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 679.652,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 688.745,
       "metricElapsedHours": 465.877,
       "metricStatus": {
         "impressions": "reported",
@@ -121,8 +121,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 683.818,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 692.911,
       "metricElapsedHours": 470.044,
       "metricStatus": {
         "impressions": "reported",
@@ -165,8 +165,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 695.477,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 704.57,
       "metricElapsedHours": 458.7,
       "metricStatus": {
         "impressions": "reported",
@@ -209,8 +209,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 703.652,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 712.744,
       "metricElapsedHours": 466.874,
       "metricStatus": {
         "impressions": "reported",
@@ -253,8 +253,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 707.818,
+      "collectedAt": "2026-12-14T20:04:43+00:00",
+      "elapsedHours": 716.911,
       "metricElapsedHours": 471.041,
       "metricStatus": {
         "impressions": "reported",
@@ -282,58 +282,6 @@
         "engagementRate": 0,
         "reposts": 0,
         "impressions": 1,
-        "clicks": 0
-      }
-    },
-    {
-      "contentId": "D46-PM",
-      "contentType": "note導線",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af4e342cb4c7286fdf67c62",
-      "sentAt": "2026-11-14T20:30:22+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2121566405959028876",
-      "text": "集計をAIへ頼むときは、完成物の欄に「率と元の件数を並べた表」と書く。\n\n僕なら、対象期間と分母の定義も条件に入れる。見た人が計算をたどれる形にしたい。\n\n依頼の条件を1枚に整理するAI司令書はこちら。\nhttps://note.com/ai_command/n/nbb052c3cb0ad",
-      "hasNoteLink": true,
-      "noteDestination": "front_product",
-      "linkEvidence": [
-        {
-          "originalUrl": "https://note.com/ai_command/n/nbb052c3cb0ad",
-          "finalUrl": "https://note.com/ai_command/n/nbb052c3cb0ad",
-          "status": "direct",
-          "destination": "front_product",
-          "checkedAt": "2026-12-14T10:59:09+00:00"
-        }
-      ],
-      "collectedAt": "2026-12-14T10:59:09+00:00",
-      "elapsedHours": 719.48,
-      "metricElapsedHours": 459.699,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-03T15:12:20.388Z",
-      "impressions": 2.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 2,
         "clicks": 0
       }
     }
