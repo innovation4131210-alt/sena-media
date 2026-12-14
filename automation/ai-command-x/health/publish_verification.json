@@ -1,7 +1,7 @@
 {
   "latest": {
-    "checkedAt": "2026-12-14T03:39:56+00:00",
-    "slot": "2026-12-14T08:10+09:00",
+    "checkedAt": "2026-12-14T10:58:31+00:00",
+    "slot": "2026-12-14T12:20+09:00",
     "ok": false,
     "contentId": null,
     "contentType": null,
@@ -11,23 +11,10 @@
     "externalLink": null,
     "warnings": [],
     "errors": [
-      "No sent or scheduled post found for slot 2026-12-14T08:10+09:00"
+      "No sent or scheduled post found for slot 2026-12-14T12:20+09:00"
     ]
   },
   "history": [
-    {
-      "checkedAt": "2026-10-25T15:57:52+00:00",
-      "slot": "2026-10-25T20:30+09:00",
-      "ok": true,
-      "contentId": "D26-PM",
-      "contentType": "note導線",
-      "bufferPostId": "6ada5f569a8a68d3cd7698fb",
-      "bufferStatus": "sent",
-      "sentAt": "2026-10-25T11:30:26.009Z",
-      "externalLink": "https://x.com/2104714619688554496/status/2114318661963911186",
-      "warnings": [],
-      "errors": []
-    },
     {
       "checkedAt": "2026-10-26T01:40:25+00:00",
       "slot": "2026-10-26T08:10+09:00",
@@ -1689,6 +1676,21 @@
       "warnings": [],
       "errors": [
         "No sent or scheduled post found for slot 2026-12-14T08:10+09:00"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-14T10:58:31+00:00",
+      "slot": "2026-12-14T12:20+09:00",
+      "ok": false,
+      "contentId": null,
+      "contentType": null,
+      "bufferPostId": null,
+      "bufferStatus": null,
+      "sentAt": null,
+      "externalLink": null,
+      "warnings": [],
+      "errors": [
+        "No sent or scheduled post found for slot 2026-12-14T12:20+09:00"
       ]
     }
   ]
