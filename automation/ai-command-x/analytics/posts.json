@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:08:28+00:00",
+  "generatedAt": "2026-12-15T17:02:01+00:00",
   "schemaVersion": 2,
   "notePurchases": null,
   "noteRevenueJpy": null,
@@ -11,7 +11,7 @@
     "channelName": "ai_command_jp"
   },
   "lookbackDays": 30,
-  "postCount": 4,
+  "postCount": 3,
   "posts": [
     {
       "contentId": "D48-PM",
@@ -30,11 +30,11 @@
           "finalUrl": "https://note.com/ai_command/n/n29d46a1b4341",
           "status": "direct",
           "destination": "free_A",
-          "checkedAt": "2026-12-15T09:08:28+00:00"
+          "checkedAt": "2026-12-15T17:02:01+00:00"
         }
       ],
-      "collectedAt": "2026-12-15T09:08:28+00:00",
-      "elapsedHours": 693.626,
+      "collectedAt": "2026-12-15T17:02:01+00:00",
+      "elapsedHours": 701.519,
       "metricElapsedHours": 457.696,
       "metricStatus": {
         "impressions": "reported",
@@ -77,8 +77,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-15T09:08:28+00:00",
-      "elapsedHours": 701.807,
+      "collectedAt": "2026-12-15T17:02:01+00:00",
+      "elapsedHours": 709.7,
       "metricElapsedHours": 465.877,
       "metricStatus": {
         "impressions": "reported",
@@ -121,8 +121,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-15T09:08:28+00:00",
-      "elapsedHours": 705.974,
+      "collectedAt": "2026-12-15T17:02:01+00:00",
+      "elapsedHours": 713.866,
       "metricElapsedHours": 470.044,
       "metricStatus": {
         "impressions": "reported",
@@ -134,50 +134,6 @@
         "saves": "missing"
       },
       "metricsUpdatedAt": "2026-12-05T13:12:40.232Z",
-      "impressions": 3.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 3,
-        "clicks": 0
-      }
-    },
-    {
-      "contentId": "D47-PM",
-      "contentType": "参加型",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af6342048a8bf93e42906e2",
-      "sentAt": "2026-11-15T20:30:30+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2121928828171780546",
-      "text": "グラフを見るとき、最初に確認するのはどれですか？\n\n①軸の単位\n②集計期間\n③比較する対象\n\n僕なら、見出しの結論を読む前に軸と凡例を一度見る。「伸びた」の中身が件数なのか割合なのかで、受け取り方も変わる。",
-      "hasNoteLink": false,
-      "noteDestination": null,
-      "linkEvidence": [],
-      "collectedAt": "2026-12-15T09:08:28+00:00",
-      "elapsedHours": 717.633,
-      "metricElapsedHours": 458.7,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-04T14:12:30.367Z",
       "impressions": 3.0,
       "likes": null,
       "comments": 0.0,
