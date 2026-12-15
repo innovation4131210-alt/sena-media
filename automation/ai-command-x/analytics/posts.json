@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:04:43+00:00",
+  "generatedAt": "2026-12-15T09:08:28+00:00",
   "schemaVersion": 2,
   "notePurchases": null,
   "noteRevenueJpy": null,
@@ -11,7 +11,7 @@
     "channelName": "ai_command_jp"
   },
   "lookbackDays": 30,
-  "postCount": 6,
+  "postCount": 4,
   "posts": [
     {
       "contentId": "D48-PM",
@@ -30,11 +30,11 @@
           "finalUrl": "https://note.com/ai_command/n/n29d46a1b4341",
           "status": "direct",
           "destination": "free_A",
-          "checkedAt": "2026-12-14T20:04:43+00:00"
+          "checkedAt": "2026-12-15T09:08:28+00:00"
         }
       ],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 680.564,
+      "collectedAt": "2026-12-15T09:08:28+00:00",
+      "elapsedHours": 693.626,
       "metricElapsedHours": 457.696,
       "metricStatus": {
         "impressions": "reported",
@@ -77,8 +77,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 688.745,
+      "collectedAt": "2026-12-15T09:08:28+00:00",
+      "elapsedHours": 701.807,
       "metricElapsedHours": 465.877,
       "metricStatus": {
         "impressions": "reported",
@@ -121,8 +121,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 692.911,
+      "collectedAt": "2026-12-15T09:08:28+00:00",
+      "elapsedHours": 705.974,
       "metricElapsedHours": 470.044,
       "metricStatus": {
         "impressions": "reported",
@@ -165,8 +165,8 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 704.57,
+      "collectedAt": "2026-12-15T09:08:28+00:00",
+      "elapsedHours": 717.633,
       "metricElapsedHours": 458.7,
       "metricStatus": {
         "impressions": "reported",
@@ -194,94 +194,6 @@
         "engagementRate": 0,
         "reposts": 0,
         "impressions": 3,
-        "clicks": 0
-      }
-    },
-    {
-      "contentId": "D47-NOON",
-      "contentType": "司令室メモ",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af6341f446d978be7ec67e8",
-      "sentAt": "2026-11-15T12:20:03+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2121805398420152656",
-      "text": "折れ線グラフの空欄を、勝手に0へ変えない。\n\n僕なら「観測できなかった期間は欠測と示し、線でつなぐ場合はその扱いを注記してください」と頼む。\n\n線が滑らかでも、その間の値を測ったとは限らない。図と元の表を並べて確認する。",
-      "hasNoteLink": false,
-      "noteDestination": null,
-      "linkEvidence": [],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 712.744,
-      "metricElapsedHours": 466.874,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-04T14:12:30.367Z",
-      "impressions": 6.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 6,
-        "clicks": 0
-      }
-    },
-    {
-      "contentId": "D47-AM",
-      "contentType": "今日の指令",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af6341f48a8bf93e42906b5",
-      "sentAt": "2026-11-15T08:10:03+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2121742485953155400",
-      "text": "【今日の指令】\nAIに棒グラフを作らせたら、縦軸の始まりを見る。\n\n「縦軸は0から始め、単位を明記してください。」\n\n僕なら、棒の長さで比較する図はここを先に確かめる。軸の途中から描くと、小さな差が大きく見えることがある。",
-      "hasNoteLink": false,
-      "noteDestination": null,
-      "linkEvidence": [],
-      "collectedAt": "2026-12-14T20:04:43+00:00",
-      "elapsedHours": 716.911,
-      "metricElapsedHours": 471.041,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-04T14:12:30.367Z",
-      "impressions": 1.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 1,
         "clicks": 0
       }
     }
