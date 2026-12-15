@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:02:01+00:00",
+  "generatedAt": "2026-12-15T23:53:43+00:00",
   "schemaVersion": 2,
   "notePurchases": null,
   "noteRevenueJpy": null,
@@ -11,7 +11,7 @@
     "channelName": "ai_command_jp"
   },
   "lookbackDays": 30,
-  "postCount": 3,
+  "postCount": 2,
   "posts": [
     {
       "contentId": "D48-PM",
@@ -30,11 +30,11 @@
           "finalUrl": "https://note.com/ai_command/n/n29d46a1b4341",
           "status": "direct",
           "destination": "free_A",
-          "checkedAt": "2026-12-15T17:02:01+00:00"
+          "checkedAt": "2026-12-15T23:53:43+00:00"
         }
       ],
-      "collectedAt": "2026-12-15T17:02:01+00:00",
-      "elapsedHours": 701.519,
+      "collectedAt": "2026-12-15T23:53:43+00:00",
+      "elapsedHours": 708.381,
       "metricElapsedHours": 457.696,
       "metricStatus": {
         "impressions": "reported",
@@ -77,53 +77,9 @@
       "hasNoteLink": false,
       "noteDestination": null,
       "linkEvidence": [],
-      "collectedAt": "2026-12-15T17:02:01+00:00",
-      "elapsedHours": 709.7,
+      "collectedAt": "2026-12-15T23:53:43+00:00",
+      "elapsedHours": 716.562,
       "metricElapsedHours": 465.877,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-05T13:12:40.232Z",
-      "impressions": 3.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 3,
-        "clicks": 0
-      }
-    },
-    {
-      "contentId": "D48-AM",
-      "contentType": "今日の指令",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af77fadbb36d00909cc060d",
-      "sentAt": "2026-11-16T08:10:03+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2122104872862437641",
-      "text": "【今日の指令】\n資料をPDFへ書き出したら、編集画面だけで確認を終えない。\n\n「書き出したPDFを開き、全ページの文字切れ・表のはみ出し・空白ページを確認してください。」\n\n僕なら納品する形式で見直す。表示を確認できない場合は、その限界も報告してもらう。",
-      "hasNoteLink": false,
-      "noteDestination": null,
-      "linkEvidence": [],
-      "collectedAt": "2026-12-15T17:02:01+00:00",
-      "elapsedHours": 713.866,
-      "metricElapsedHours": 470.044,
       "metricStatus": {
         "impressions": "reported",
         "likes": "missing",
