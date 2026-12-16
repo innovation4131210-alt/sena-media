@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-16T06:44:39.652Z",
-  "tokyoDate": "2026-12-16",
+  "capturedAt": "2026-12-16T21:53:20.551Z",
+  "tokyoDate": "2026-12-17",
   "readOnly": true,
   "inventoryComplete": false,
   "commercialGateViolated": false,
@@ -78,7 +78,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.122Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.827Z"
     },
     {
       "id": "6b1f36f4f6c77db49759ab4d",
@@ -137,7 +137,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.118Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b1f36f4f6c77db49759ab4e",
@@ -196,7 +196,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.140Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b1b4255dd8e434794e59d02",
@@ -255,7 +255,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.111Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b1b4255dd8e434794e59d01",
@@ -314,7 +314,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.149Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b1b4255dd8e434794e59d03",
@@ -373,7 +373,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.148Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b174db53f870d691899328e",
@@ -432,7 +432,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.141Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b174db53f870d6918993292",
@@ -491,7 +491,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.136Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.828Z"
     },
     {
       "id": "6b174db53f870d69189932af",
@@ -550,7 +550,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.138Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5e",
@@ -609,7 +609,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.130Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa61",
@@ -668,7 +668,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.112Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6b0e12f09931ce840d1aaa5b",
@@ -727,7 +727,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.127Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6afb9d63a305dc03928dd584",
@@ -786,7 +786,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.119Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6afb9d63a305dc03928dd58f",
@@ -845,7 +845,7 @@
           "unit": "count"
         }
       ],
-      "metricsUpdatedAt": "2026-12-16T00:23:35.123Z"
+      "metricsUpdatedAt": "2026-12-16T20:51:58.829Z"
     },
     {
       "id": "6afb9d63a305dc03928dd589",
@@ -5927,18 +5927,18 @@
   "continuity": {
     "lane": "sena_instagram",
     "expectedTimeJst": "20:30",
-    "evaluatedAt": "2026-12-16T06:44:39.652Z",
+    "evaluatedAt": "2026-12-16T21:53:20.551Z",
     "mutationAllowed": false,
     "status": "action_required",
     "ok": false,
     "cadence": "three_posts_daily",
     "batchSize": 3,
-    "expectedPublicationDueAt": "2026-12-16T11:30:00.000Z",
+    "expectedPublicationDueAt": "2026-12-17T11:30:00.000Z",
     "todayPublicationStatus": "not_due_for_verification",
     "publishedIds": [],
     "publishedUrls": [],
     "futureDates": [],
-    "nextBatchDate": "2026-12-16",
+    "nextBatchDate": "2026-12-17",
     "errors": [
       "next_batch_reservation_unverified"
     ],
@@ -5950,5 +5950,5 @@
   "sentTextChangeDetected": false,
   "sentTextChangeCount": 0,
   "sentTextChanges": [],
-  "workflowRunId": "49737496314"
+  "workflowRunId": "49914164617"
 }
