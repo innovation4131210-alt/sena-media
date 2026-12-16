@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:53:43+00:00",
+  "generatedAt": "2026-12-16T05:24:04+00:00",
   "schemaVersion": 2,
   "notePurchases": null,
   "noteRevenueJpy": null,
@@ -11,7 +11,7 @@
     "channelName": "ai_command_jp"
   },
   "lookbackDays": 30,
-  "postCount": 2,
+  "postCount": 1,
   "posts": [
     {
       "contentId": "D48-PM",
@@ -30,11 +30,11 @@
           "finalUrl": "https://note.com/ai_command/n/n29d46a1b4341",
           "status": "direct",
           "destination": "free_A",
-          "checkedAt": "2026-12-15T23:53:43+00:00"
+          "checkedAt": "2026-12-16T05:24:04+00:00"
         }
       ],
-      "collectedAt": "2026-12-15T23:53:43+00:00",
-      "elapsedHours": 708.381,
+      "collectedAt": "2026-12-16T05:24:04+00:00",
+      "elapsedHours": 713.887,
       "metricElapsedHours": 457.696,
       "metricStatus": {
         "impressions": "reported",
@@ -63,50 +63,6 @@
         "reposts": 0,
         "impressions": 12,
         "clicks": 1
-      }
-    },
-    {
-      "contentId": "D48-NOON",
-      "contentType": "実務ノウハウ",
-      "experimentId": null,
-      "hookVariant": null,
-      "bufferPostId": "6af77fad4b28296eb1176ba3",
-      "sentAt": "2026-11-16T12:20:02+09:00",
-      "externalLink": "https://x.com/2104714619688554496/status/2122167782678692038",
-      "text": "PDFの文章をコピーできても、読む順番まで合っているとは限らない。\n\n段組みの本文に、別の段や脚注が混ざることがある。\n\n僕ならAIに、抽出した文章の段落順を元ページと照合してもらう。見た目の確認と、テキスト抽出の確認を分ける。",
-      "hasNoteLink": false,
-      "noteDestination": null,
-      "linkEvidence": [],
-      "collectedAt": "2026-12-15T23:53:43+00:00",
-      "elapsedHours": 716.562,
-      "metricElapsedHours": 465.877,
-      "metricStatus": {
-        "impressions": "reported",
-        "likes": "missing",
-        "comments": "reported",
-        "reposts": "reported",
-        "quotes": "missing",
-        "clicks": "reported",
-        "saves": "missing"
-      },
-      "metricsUpdatedAt": "2026-12-05T13:12:40.232Z",
-      "impressions": 3.0,
-      "likes": null,
-      "comments": 0.0,
-      "reposts": 0.0,
-      "quotes": null,
-      "clicks": 0.0,
-      "saves": null,
-      "bufferEngagementRate": 0,
-      "interactionRatePct": null,
-      "clickRatePct": 0.0,
-      "rawMetrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "reposts": 0,
-        "impressions": 3,
-        "clicks": 0
       }
     }
   ]
