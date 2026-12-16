@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:09:12.344Z",
+  "updatedAt": "2026-12-16T05:59:44.817Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 9,
@@ -793,10 +793,20 @@
   "lastRun": {
     "channelId": "6ab74779ea19ca0bdef024db",
     "channelName": "mio_ai_life_jp",
-    "scheduledCount": 6,
-    "verifiedVisualCount": 6,
+    "scheduledCount": 4,
+    "verifiedVisualCount": 4,
     "recentSentCount": 20,
     "recentSent": [
+      {
+        "bufferPostId": "6b1c8d2ef04471b5121d4a73",
+        "sentAt": "2026-12-15T23:03:32.572Z",
+        "externalLink": "https://x.com/1450766167/status/2132974869188944332"
+      },
+      {
+        "bufferPostId": "6b1c845cb9324e5a226a966b",
+        "sentAt": "2026-12-15T10:31:10.150Z",
+        "externalLink": "https://x.com/1450766167/status/2132785528168706330"
+      },
       {
         "bufferPostId": "6b1c842db9324e5a226a94ff",
         "sentAt": "2026-12-14T23:03:08.129Z",
@@ -886,30 +896,20 @@
         "bufferPostId": "6b0544097ab5fcce3e84ea1f",
         "sentAt": "2026-11-28T23:01:29.942Z",
         "externalLink": "https://x.com/1450766167/status/2126813761306538386"
-      },
-      {
-        "bufferPostId": "6b0af5fbdf06f0053f5f6d51",
-        "sentAt": "2026-11-28T15:40:43.776Z",
-        "externalLink": "https://x.com/1450766167/status/2126702838671651098"
-      },
-      {
-        "bufferPostId": "6b0543b0db8b661cdbebfef2",
-        "sentAt": "2026-11-27T23:01:33.148Z",
-        "externalLink": "https://x.com/1450766167/status/2126451386812354722"
       }
     ],
-    "verifiedAt": "2026-12-15T10:09:12.344Z"
+    "verifiedAt": "2026-12-16T05:59:44.817Z"
   },
   "refillReason": "Bridge Oct 10-12 after repeated successful owner runs produced no pending approved intents; use only unique QC-accepted existing visuals, then return normal replenishment to the MIO photo-production owner.",
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-15T10:09:12.344Z",
+    "checkedAt": "2026-12-16T05:59:44.817Z",
     "status": "source_exhausted",
     "ok": false,
     "severity": "warning",
     "coverageStatus": "sufficient_observed",
     "sourceStatus": "exhausted",
-    "futureScheduledCount": 6,
+    "futureScheduledCount": 4,
     "futurePendingCount": 0,
     "futureReadyPendingCount": 0,
     "futureBlockedPendingCount": 0,
@@ -918,7 +918,7 @@
     "historicalScheduledCount": 31,
     "overdueProviderScheduledCount": 0,
     "invalidProviderScheduledCount": 0,
-    "nextScheduledAt": "2026-12-15T10:30:00.000Z",
+    "nextScheduledAt": "2026-12-16T10:30:00.000Z",
     "lastScheduledAt": "2026-12-17T23:00:00.000Z",
     "largestGapHours": 12.5,
     "thresholds": {
