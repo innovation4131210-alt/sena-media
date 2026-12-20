@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T05:17:56.664Z",
+  "updatedAt": "2026-12-20T17:24:27.382Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 9,
@@ -793,8 +793,8 @@
   "lastRun": {
     "channelId": "6ab74779ea19ca0bdef024db",
     "channelName": "mio_ai_life_jp",
-    "scheduledCount": 0,
-    "verifiedVisualCount": 0,
+    "scheduledCount": 8,
+    "verifiedVisualCount": 8,
     "recentSentCount": 20,
     "recentSent": [
       {
@@ -898,18 +898,18 @@
         "externalLink": "https://x.com/1450766167/status/2130135624636051898"
       }
     ],
-    "verifiedAt": "2026-12-20T05:17:56.664Z"
+    "verifiedAt": "2026-12-20T17:24:27.382Z"
   },
   "refillReason": "Bridge Oct 10-12 after repeated successful owner runs produced no pending approved intents; use only unique QC-accepted existing visuals, then return normal replenishment to the MIO photo-production owner.",
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-20T05:17:56.664Z",
-    "status": "exhausted",
+    "checkedAt": "2026-12-20T17:24:27.382Z",
+    "status": "source_exhausted",
     "ok": false,
-    "severity": "error",
-    "coverageStatus": "empty",
+    "severity": "warning",
+    "coverageStatus": "sufficient_observed",
     "sourceStatus": "exhausted",
-    "futureScheduledCount": 0,
+    "futureScheduledCount": 8,
     "futurePendingCount": 0,
     "futureReadyPendingCount": 0,
     "futureBlockedPendingCount": 0,
@@ -918,15 +918,14 @@
     "historicalScheduledCount": 31,
     "overdueProviderScheduledCount": 0,
     "invalidProviderScheduledCount": 0,
-    "nextScheduledAt": null,
-    "lastScheduledAt": null,
-    "largestGapHours": null,
+    "nextScheduledAt": "2026-12-20T23:00:00.000Z",
+    "lastScheduledAt": "2026-12-24T10:30:00.000Z",
+    "largestGapHours": 12.5,
     "thresholds": {
       "minimumFutureScheduled": 3,
       "maximumGapHours": 36
     },
     "reasons": [
-      "no_future_provider_reservations",
       "future_source_exhausted"
     ],
     "mutationAllowed": false,
