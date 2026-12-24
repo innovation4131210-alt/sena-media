@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:07:29.996Z",
+  "updatedAt": "2026-12-24T06:22:04.098Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 10,
@@ -479,21 +479,21 @@
   "lastRun": {
     "channelId": "6ab4f318ea19ca0bded37a49",
     "channelName": "sena_ai_studio",
-    "scheduledCount": 2,
-    "verifiedVisualCount": 2,
+    "scheduledCount": 1,
+    "verifiedVisualCount": 1,
     "heldVisualRequiredCount": 0,
     "created": 0,
-    "verifiedAt": "2026-12-23T19:07:29.996Z"
+    "verifiedAt": "2026-12-24T06:22:04.098Z"
   },
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-23T19:07:29.996Z",
+    "checkedAt": "2026-12-24T06:22:04.098Z",
     "status": "low_coverage",
     "ok": false,
     "severity": "warning",
     "coverageStatus": "low_coverage",
     "sourceStatus": "exhausted",
-    "futureScheduledCount": 2,
+    "futureScheduledCount": 1,
     "futurePendingCount": 0,
     "futureReadyPendingCount": 0,
     "futureBlockedPendingCount": 0,
@@ -502,9 +502,9 @@
     "historicalScheduledCount": 35,
     "overdueProviderScheduledCount": 0,
     "invalidProviderScheduledCount": 0,
-    "nextScheduledAt": "2026-12-23T23:10:00.000Z",
+    "nextScheduledAt": "2026-12-24T10:40:00.000Z",
     "lastScheduledAt": "2026-12-24T10:40:00.000Z",
-    "largestGapHours": 11.5,
+    "largestGapHours": 4.298861666666666,
     "thresholds": {
       "minimumFutureScheduled": 3,
       "maximumGapHours": 36
