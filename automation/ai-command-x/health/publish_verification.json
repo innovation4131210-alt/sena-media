@@ -1,7 +1,7 @@
 {
   "latest": {
-    "checkedAt": "2026-12-25T03:21:23+00:00",
-    "slot": "2026-12-25T08:10+09:00",
+    "checkedAt": "2026-12-25T11:10:02+00:00",
+    "slot": "2026-12-25T12:20+09:00",
     "ok": false,
     "contentId": null,
     "contentType": null,
@@ -11,23 +11,10 @@
     "externalLink": null,
     "warnings": [],
     "errors": [
-      "No sent or scheduled post found for slot 2026-12-25T08:10+09:00"
+      "No sent or scheduled post found for slot 2026-12-25T12:20+09:00"
     ]
   },
   "history": [
-    {
-      "checkedAt": "2026-11-05T11:38:39+00:00",
-      "slot": "2026-11-05T12:20+09:00",
-      "ok": true,
-      "contentId": "D37-NOON",
-      "contentType": "実務ノウハウ",
-      "bufferPostId": "6ae87cd33ac2985de1cc7a91",
-      "bufferStatus": "sent",
-      "sentAt": "2026-11-05T03:20:02.114Z",
-      "externalLink": "https://x.com/2104714619688554496/status/2118181515561456025",
-      "warnings": [],
-      "errors": []
-    },
     {
       "checkedAt": "2026-11-05T19:49:31+00:00",
       "slot": "2026-11-05T20:30+09:00",
@@ -1751,6 +1738,21 @@
       "warnings": [],
       "errors": [
         "No sent or scheduled post found for slot 2026-12-25T08:10+09:00"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-25T11:10:02+00:00",
+      "slot": "2026-12-25T12:20+09:00",
+      "ok": false,
+      "contentId": null,
+      "contentType": null,
+      "bufferPostId": null,
+      "bufferStatus": null,
+      "sentAt": null,
+      "externalLink": null,
+      "warnings": [],
+      "errors": [
+        "No sent or scheduled post found for slot 2026-12-25T12:20+09:00"
       ]
     }
   ]
