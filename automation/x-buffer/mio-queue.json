@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:24:02.870Z",
+  "updatedAt": "2026-12-29T20:09:18.817Z",
   "policy": {
     "enabled": true,
     "maxScheduled": 9,
@@ -793,10 +793,15 @@
   "lastRun": {
     "channelId": "6ab74779ea19ca0bdef024db",
     "channelName": "mio_ai_life_jp",
-    "scheduledCount": 4,
-    "verifiedVisualCount": 4,
+    "scheduledCount": 3,
+    "verifiedVisualCount": 3,
     "recentSentCount": 20,
     "recentSent": [
+      {
+        "bufferPostId": "6b306e6c6a8dfd2bf77b57b2",
+        "sentAt": "2026-12-29T10:31:08.457Z",
+        "externalLink": "https://x.com/1450766167/status/2137858951429386313"
+      },
       {
         "bufferPostId": "6b2dc03c9150bd720a0ca886",
         "sentAt": "2026-12-28T10:31:04.344Z",
@@ -891,25 +896,20 @@
         "bufferPostId": "6b1c8ed84709dfbc11f1601b",
         "sentAt": "2026-12-16T10:30:49.873Z",
         "externalLink": "https://x.com/1450766167/status/2133147831040884759"
-      },
-      {
-        "bufferPostId": "6b1c8d2ef04471b5121d4a73",
-        "sentAt": "2026-12-15T23:03:32.572Z",
-        "externalLink": "https://x.com/1450766167/status/2132974869188944332"
       }
     ],
-    "verifiedAt": "2026-12-29T07:24:02.870Z"
+    "verifiedAt": "2026-12-29T20:09:18.817Z"
   },
   "refillReason": "Bridge Oct 10-12 after repeated successful owner runs produced no pending approved intents; use only unique QC-accepted existing visuals, then return normal replenishment to the MIO photo-production owner.",
   "inventoryHealth": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-29T07:24:02.870Z",
+    "checkedAt": "2026-12-29T20:09:18.817Z",
     "status": "source_exhausted",
     "ok": false,
     "severity": "warning",
     "coverageStatus": "sufficient_observed",
     "sourceStatus": "exhausted",
-    "futureScheduledCount": 4,
+    "futureScheduledCount": 3,
     "futurePendingCount": 0,
     "futureReadyPendingCount": 0,
     "futureBlockedPendingCount": 0,
@@ -918,7 +918,7 @@
     "historicalScheduledCount": 31,
     "overdueProviderScheduledCount": 0,
     "invalidProviderScheduledCount": 0,
-    "nextScheduledAt": "2026-12-29T10:30:00.000Z",
+    "nextScheduledAt": "2026-12-30T10:30:00.000Z",
     "lastScheduledAt": "2027-01-01T10:30:00.000Z",
     "largestGapHours": 24,
     "thresholds": {
