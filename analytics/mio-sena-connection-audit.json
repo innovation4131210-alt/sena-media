@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T20:23:30.382Z",
+  "checkedAt": "2026-12-31T20:39:05.889Z",
   "readOnly": true,
   "connections": [
     {
@@ -29,9 +29,17 @@
           "historyTruncated": false,
           "knownMioXPostPresent": false,
           "counts": {
-            "sent": 83
+            "sent": 84
           },
           "posts": [
+            {
+              "id": "6b364705ef0536c4b2f482b8",
+              "status": "sent",
+              "dueAt": "2026-12-31T12:13:52.000Z",
+              "sentAt": "2026-12-31T12:13:52.000Z",
+              "externalLink": "https://www.threads.com/@sena.virtual.studio/post/DhnM5jtjqNm",
+              "textHash": "07e815d788482a767855c8a4e4ce30e53cfbe9ddc48519934daa0609f60e06d2"
+            },
             {
               "id": "6b33c9986f24222aef7c7cd8",
               "status": "sent",
@@ -710,10 +718,18 @@
           "historyTruncated": false,
           "knownMioXPostPresent": false,
           "counts": {
-            "sent": 89,
+            "sent": 90,
             "draft": 1
           },
           "posts": [
+            {
+              "id": "6b3646ebad655b010ac2fe44",
+              "status": "sent",
+              "dueAt": "2026-12-31T12:13:27.000Z",
+              "sentAt": "2026-12-31T12:13:27.000Z",
+              "externalLink": "https://www.threads.com/@mio.ai_life/post/DhnM2jpDq7v",
+              "textHash": "ee0bd082469230ed2492461991c8898ab113c758202ced3bf140c3998a4228c5"
+            },
             {
               "id": "6b33c97a266a14070c7385e6",
               "status": "sent",
@@ -2264,18 +2280,18 @@
     "sena_instagram": {
       "lane": "sena_instagram",
       "expectedTimeJst": "20:30",
-      "evaluatedAt": "2026-12-30T20:23:30.382Z",
+      "evaluatedAt": "2026-12-31T20:39:05.889Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
       "cadence": "three_posts_daily",
       "batchSize": 3,
-      "expectedPublicationDueAt": "2026-12-31T11:30:00.000Z",
+      "expectedPublicationDueAt": "2027-01-01T11:30:00.000Z",
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
-      "nextBatchDate": "2026-12-31",
+      "nextBatchDate": "2027-01-01",
       "errors": [
         "next_batch_reservation_unverified"
       ],
@@ -2287,18 +2303,18 @@
     "mio_threads": {
       "lane": "mio_threads",
       "expectedTimeJst": "19:00",
-      "evaluatedAt": "2026-12-30T20:23:30.382Z",
+      "evaluatedAt": "2026-12-31T20:39:05.889Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-31T10:00:00.000Z",
+      "expectedPublicationDueAt": "2027-01-01T10:00:00.000Z",
       "publicationGraceMinutes": 60,
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2027-01-01",
+      "firstUnverifiedDate": "2027-01-02",
       "errors": [
         "next_day_reservation_unverified"
       ],
@@ -2310,18 +2326,18 @@
     "sena_threads": {
       "lane": "sena_threads",
       "expectedTimeJst": "20:10",
-      "evaluatedAt": "2026-12-30T20:23:30.382Z",
+      "evaluatedAt": "2026-12-31T20:39:05.889Z",
       "mutationAllowed": false,
       "status": "action_required",
       "ok": false,
-      "expectedPublicationDueAt": "2026-12-31T11:10:00.000Z",
+      "expectedPublicationDueAt": "2027-01-01T11:10:00.000Z",
       "publicationGraceMinutes": 60,
       "todayPublicationStatus": "not_due_for_verification",
       "publishedIds": [],
       "publishedUrls": [],
       "futureDates": [],
       "consecutiveFutureDays": 0,
-      "firstUnverifiedDate": "2027-01-01",
+      "firstUnverifiedDate": "2027-01-02",
       "errors": [
         "next_day_reservation_unverified"
       ],
