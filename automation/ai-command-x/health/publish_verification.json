@@ -1,7 +1,7 @@
 {
   "latest": {
-    "checkedAt": "2026-12-31T11:40:29+00:00",
-    "slot": "2026-12-31T12:20+09:00",
+    "checkedAt": "2026-12-31T19:43:50+00:00",
+    "slot": "2026-12-31T20:30+09:00",
     "ok": false,
     "contentId": null,
     "contentType": null,
@@ -11,23 +11,10 @@
     "externalLink": null,
     "warnings": [],
     "errors": [
-      "No sent or scheduled post found for slot 2026-12-31T12:20+09:00"
+      "No sent or scheduled post found for slot 2026-12-31T20:30+09:00"
     ]
   },
   "history": [
-    {
-      "checkedAt": "2026-11-11T11:28:58+00:00",
-      "slot": "2026-11-11T12:20+09:00",
-      "ok": true,
-      "contentId": "D43-NOON",
-      "contentType": "司令室メモ",
-      "bufferPostId": "6af0cda2562f2e6de9d9cb0f",
-      "bufferStatus": "sent",
-      "sentAt": "2026-11-11T03:20:02.450Z",
-      "externalLink": "https://x.com/2104714619688554496/status/2120355844487356696",
-      "warnings": [],
-      "errors": []
-    },
     {
       "checkedAt": "2026-11-11T19:29:21+00:00",
       "slot": "2026-11-11T20:30+09:00",
@@ -1783,6 +1770,21 @@
       "warnings": [],
       "errors": [
         "No sent or scheduled post found for slot 2026-12-31T12:20+09:00"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-31T19:43:50+00:00",
+      "slot": "2026-12-31T20:30+09:00",
+      "ok": false,
+      "contentId": null,
+      "contentType": null,
+      "bufferPostId": null,
+      "bufferStatus": null,
+      "sentAt": null,
+      "externalLink": null,
+      "warnings": [],
+      "errors": [
+        "No sent or scheduled post found for slot 2026-12-31T20:30+09:00"
       ]
     }
   ]
